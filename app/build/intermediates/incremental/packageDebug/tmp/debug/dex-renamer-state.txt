@@ -1,12 +1,12 @@
-#Wed Nov 25 14:25:05 GMT+07:00 2026
-base.0=D\:\\Projects code\\Android_Studio\\DoAnGK_fake\\app\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
-base.1=D\:\\Projects code\\Android_Studio\\DoAnGK_fake\\app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
-base.2=D\:\\Projects code\\Android_Studio\\DoAnGK_fake\\app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\13\\classes.dex
-base.3=D\:\\Projects code\\Android_Studio\\DoAnGK_fake\\app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\14\\classes.dex
-base.4=D\:\\Projects code\\Android_Studio\\DoAnGK_fake\\app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\5\\classes.dex
-base.5=D\:\\Projects code\\Android_Studio\\DoAnGK_fake\\app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\8\\classes.dex
-base.6=D\:\\Projects code\\Android_Studio\\DoAnGK_fake\\app\\app\\build\\intermediates\\global_synthetics_dex\\debug\\generateDebugGlobalSynthetics\\classes.dex
-base.7=D\:\\Projects code\\Android_Studio\\DoAnGK_fake\\app\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
+#Fri Nov 27 07:51:36 GMT+07:00 2026
+base.0=D\:\\Projects code\\Android_Studio\\DoAnGK_foodManager\\app\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+base.1=D\:\\Projects code\\Android_Studio\\DoAnGK_foodManager\\app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.2=D\:\\Projects code\\Android_Studio\\DoAnGK_foodManager\\app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\13\\classes.dex
+base.3=D\:\\Projects code\\Android_Studio\\DoAnGK_foodManager\\app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\14\\classes.dex
+base.4=D\:\\Projects code\\Android_Studio\\DoAnGK_foodManager\\app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\5\\classes.dex
+base.5=D\:\\Projects code\\Android_Studio\\DoAnGK_foodManager\\app\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\8\\classes.dex
+base.6=D\:\\Projects code\\Android_Studio\\DoAnGK_foodManager\\app\\app\\build\\intermediates\\global_synthetics_dex\\debug\\generateDebugGlobalSynthetics\\classes.dex
+base.7=D\:\\Projects code\\Android_Studio\\DoAnGK_foodManager\\app\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
 path.0=classes.dex
 path.1=0/classes.dex
 path.2=13/classes.dex

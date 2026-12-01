@@ -92,6 +92,24 @@
                             }
                         },
                         {
+                            "id": "HardcodedText",
+                            "shortDescription": {
+                                "text": "Hardcoded text"
+                            },
+                            "fullDescription": {
+                                "text": "Hardcoding text attributes directly in layout files is bad for several reasons:\n\n* When creating configuration variations (for example for landscape or portrait) you have to repeat the actual text (and keep it up to date when making changes)\n\n* The application cannot be translated to other languages by just adding new translations for existing string resources.\n\nThere are quickfixes to automatically extract this hardcoded string into a resource lookup."
+                            },
+                            "defaultConfiguration": {
+                                "level": "warning",
+                                "rank": 60
+                            },
+                            "properties": {
+                                "tags": [
+                                    "Internationalization"
+                                ]
+                            }
+                        },
+                        {
                             "id": "NotifyDataSetChanged",
                             "shortDescription": {
                                 "text": "Invalidating All RecyclerView Data"
@@ -154,7 +172,7 @@
             },
             "originalUriBaseIds": {
                 "%SRCROOT%": {
-                    "uri": "file:///D:/Projects%20code/Android_Studio/DoAnGK_fake/app/"
+                    "uri": "file:///D:/Projects%20code/Android_Studio/DoAnGK_foodManager/app/"
                 }
             },
             "results": [
@@ -162,7 +180,7 @@
                     "ruleId": "AndroidGradlePluginVersion",
                     "ruleIndex": 0,
                     "message": {
-                        "text": "A newer version of com.android.application than 9.4.1 is available: 9.5.2"
+                        "text": "A newer version of com.android.application than 9.4.1 is available: 9.5.3"
                     },
                     "locations": [
                         {
@@ -195,7 +213,7 @@
                     "fixes": [
                         {
                             "description": {
-                                "text": "Replace with 9.5.2"
+                                "text": "Replace with 9.5.3"
                             },
                             "artifactChanges": [
                                 {
@@ -214,7 +232,7 @@
                                                 "charLength": 5
                                             },
                                             "insertedContent": {
-                                                "text": "9.5.2\n"
+                                                "text": "9.5.3\n"
                                             }
                                         }
                                     ]
@@ -228,7 +246,7 @@
                 },
                 {
                     "ruleId": "PluralsCandidate",
-                    "ruleIndex": 5,
+                    "ruleIndex": 6,
                     "message": {
                         "text": "Formatting %d followed by words (\"food\"): This should probably be a plural rather than a string"
                     },
@@ -244,7 +262,7 @@
                                     "startColumn": 5,
                                     "endLine": 35,
                                     "endColumn": 124,
-                                    "charOffset": 1897,
+                                    "charOffset": 1917,
                                     "charLength": 119,
                                     "snippet": {
                                         "text": "<string name=\"category_delete_blocked_message\">Category %1$s is used by %2$d food(s), so it cannot be deleted.</string>"
@@ -335,7 +353,7 @@
                 },
                 {
                     "ruleId": "NotifyDataSetChanged",
-                    "ruleIndex": 4,
+                    "ruleIndex": 5,
                     "message": {
                         "text": "It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort.",
                         "markdown": "It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort."
@@ -374,7 +392,7 @@
                 },
                 {
                     "ruleId": "NotifyDataSetChanged",
-                    "ruleIndex": 4,
+                    "ruleIndex": 5,
                     "message": {
                         "text": "It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort.",
                         "markdown": "It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort."
@@ -413,7 +431,7 @@
                 },
                 {
                     "ruleId": "UnusedResources",
-                    "ruleIndex": 6,
+                    "ruleIndex": 7,
                     "message": {
                         "text": "The resource R.color.black appears to be unused",
                         "markdown": "The resource `R.color.black` appears to be unused"
@@ -450,6 +468,47 @@
                     ],
                     "partialFingerprints": {
                         "sourceContext/v1": "c10f344f3f154a56"
+                    }
+                },
+                {
+                    "ruleId": "UnusedResources",
+                    "ruleIndex": 7,
+                    "message": {
+                        "text": "The resource R.string.login_username_hint appears to be unused",
+                        "markdown": "The resource `R.string.login_username_hint` appears to be unused"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "app/src/main/res/values/strings.xml"
+                                },
+                                "region": {
+                                    "startLine": 7,
+                                    "startColumn": 13,
+                                    "endLine": 7,
+                                    "endColumn": 39,
+                                    "charOffset": 214,
+                                    "charLength": 26,
+                                    "snippet": {
+                                        "text": "name=\"login_username_hint\""
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 5,
+                                    "endLine": 10,
+                                    "snippet": {
+                                        "text": "    <string name=\"login_username_label\">Username:</string>\n    <string name=\"login_password_label\">Password:</string>\n    <string name=\"login_username_hint\">Enter username</string>\n    <string name=\"login_password_hint\">Enter password</string>\n    <string name=\"login_button\">Đăng nhập</string>\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "fixes": [
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "2c3c8be42d394e43"
                     }
                 },
                 {
@@ -1044,6 +1103,45 @@
                     ],
                     "partialFingerprints": {
                         "sourceContext/v1": "20112c3fb4c6ca97"
+                    }
+                },
+                {
+                    "ruleId": "HardcodedText",
+                    "ruleIndex": 4,
+                    "message": {
+                        "text": "Hardcoded string \"admin\", should use @string resource",
+                        "markdown": "Hardcoded string \"admin\", should use `@string` resource"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "app/src/main/res/layout/activity_login.xml"
+                                },
+                                "region": {
+                                    "startLine": 84,
+                                    "startColumn": 25,
+                                    "endLine": 84,
+                                    "endColumn": 45,
+                                    "charOffset": 3725,
+                                    "charLength": 20,
+                                    "snippet": {
+                                        "text": "android:hint=\"admin\""
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 82,
+                                    "endLine": 87,
+                                    "snippet": {
+                                        "text": "                        android:layout_height=\"wrap_content\"\n                        android:autofillHints=\"username\"\n                        android:hint=\"admin\"\n                        android:inputType=\"text\"\n                        android:maxLines=\"1\"\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "eff0161701ccc055"
                     }
                 }
             ]

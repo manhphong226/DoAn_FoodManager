@@ -4,7 +4,7 @@
     <issue
         id="AndroidGradlePluginVersion"
         severity="Warning"
-        message="A newer version of com.android.application than 9.4.1 is available: 9.5.2"
+        message="A newer version of com.android.application than 9.4.1 is available: 9.5.3"
         category="Correctness"
         priority="4"
         summary="Obsolete Android Gradle Plugin Version"
@@ -12,7 +12,7 @@
         errorLine1="agp = &quot;9.4.1&quot;"
         errorLine2="      ~~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\gradle\libs.versions.toml"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\gradle\libs.versions.toml"
             line="2"
             column="7"/>
     </issue>
@@ -30,7 +30,7 @@
         errorLine1="    &lt;string name=&quot;category_delete_blocked_message&quot;>Category %1$s is used by %2$d food(s), so it cannot be deleted.&lt;/string>"
         errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\values-en\strings.xml"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\values-en\strings.xml"
             line="35"
             column="5"/>
     </issue>
@@ -48,7 +48,7 @@
         errorLine1="        android:allowBackup=&quot;true&quot;"
         errorLine2="                             ~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\AndroidManifest.xml"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\AndroidManifest.xml"
             line="14"
             column="30"/>
     </issue>
@@ -64,7 +64,7 @@
         errorLine1="        adapter.notifyDataSetChanged();"
         errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\CategoryActivity.java"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\CategoryActivity.java"
             line="227"
             column="9"/>
     </issue>
@@ -80,7 +80,7 @@
         errorLine1="        adapter.notifyDataSetChanged();"
         errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\FoodListActivity.java"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\FoodListActivity.java"
             line="161"
             column="9"/>
     </issue>
@@ -96,9 +96,25 @@
         errorLine1="    &lt;color name=&quot;black&quot;>#000000&lt;/color>"
         errorLine2="           ~~~~~~~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\values\colors.xml"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\values\colors.xml"
             line="9"
             column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        severity="Warning"
+        message="The resource `R.string.login_username_hint` appears to be unused"
+        category="Performance"
+        priority="3"
+        summary="Unused resources"
+        explanation="Unused resources make applications larger and slow down builds.&#xA;&#xA;&#xA;The unused resource check can ignore tests. If you want to include resources that are only referenced from tests, consider packaging them in a test source set instead.&#xA;&#xA;You can include test sources in the unused resource check by setting the system property `lint.unused-resources.include-tests=true`, and to exclude them (usually for performance reasons), use `lint.unused-resources.exclude-tests=true`.&#xA;"
+        errorLine1="    &lt;string name=&quot;login_username_hint&quot;>Enter username&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\values\strings.xml"
+            line="7"
+            column="13"/>
     </issue>
 
     <issue
@@ -114,7 +130,7 @@
         errorLine1="                &lt;Button"
         errorLine2="                 ~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_about.xml"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_about.xml"
             line="114"
             column="18"/>
     </issue>
@@ -132,7 +148,7 @@
         errorLine1="                &lt;Button"
         errorLine2="                 ~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_about.xml"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_about.xml"
             line="123"
             column="18"/>
     </issue>
@@ -150,7 +166,7 @@
         errorLine1="                &lt;Button"
         errorLine2="                 ~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_category.xml"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_category.xml"
             line="126"
             column="18"/>
     </issue>
@@ -168,7 +184,7 @@
         errorLine1="                &lt;Button"
         errorLine2="                 ~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_category.xml"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_category.xml"
             line="135"
             column="18"/>
     </issue>
@@ -186,7 +202,7 @@
         errorLine1="                &lt;Button"
         errorLine2="                 ~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_food_form.xml"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_food_form.xml"
             line="165"
             column="18"/>
     </issue>
@@ -204,7 +220,7 @@
         errorLine1="                &lt;Button"
         errorLine2="                 ~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_food_form.xml"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_food_form.xml"
             line="174"
             column="18"/>
     </issue>
@@ -220,7 +236,7 @@
         errorLine1="        mapView.setOnTouchListener(new View.OnTouchListener() {"
         errorLine2="        ^">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\AboutActivity.java"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\AboutActivity.java"
             line="122"
             column="9"/>
     </issue>
@@ -236,9 +252,25 @@
         errorLine1="            public boolean onTouch(View view, MotionEvent motionEvent) {"
         errorLine2="                           ~~~~~~~">
         <location
-            file="D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\AboutActivity.java"
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\AboutActivity.java"
             line="124"
             column="28"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        severity="Warning"
+        message="Hardcoded string &quot;admin&quot;, should use `@string` resource"
+        category="Internationalization"
+        priority="5"
+        summary="Hardcoded text"
+        explanation="Hardcoding text attributes directly in layout files is bad for several reasons:&#xA;&#xA;* When creating configuration variations (for example for landscape or portrait) you have to repeat the actual text (and keep it up to date when making changes)&#xA;&#xA;* The application cannot be translated to other languages by just adding new translations for existing string resources.&#xA;&#xA;There are quickfixes to automatically extract this hardcoded string into a resource lookup."
+        errorLine1="                        android:hint=&quot;admin&quot;"
+        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_login.xml"
+            line="84"
+            column="25"/>
     </issue>
 
 </issues>

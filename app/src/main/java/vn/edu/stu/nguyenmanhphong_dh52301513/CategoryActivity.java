@@ -247,7 +247,10 @@ public class CategoryActivity extends AppCompatActivity {
 
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
-        if (item.getItemId() == R.id.mnuAllFoods) {
+        if (item.getItemId() == R.id.mnuCategories) {
+            clearForm();
+            loadCategories();
+        } else if (item.getItemId() == R.id.mnuAllFoods) {
             Intent intent = new Intent(CategoryActivity.this, FoodListActivity.class);
             startActivity(intent);
         } else if (item.getItemId() == R.id.mnuAbout) {

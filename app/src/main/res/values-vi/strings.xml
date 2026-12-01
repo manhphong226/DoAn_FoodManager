@@ -4,8 +4,8 @@
     <!-- Login -->
     <string name="login_username_label">Username:</string>
     <string name="login_password_label">Password:</string>
-    <string name="login_username_hint">admin</string>
-    <string name="login_password_hint">•••</string>
+    <string name="login_username_hint">Enter username</string>
+    <string name="login_password_hint">Enter password</string>
     <string name="login_button">Đăng nhập</string>
     <string name="login_error_empty">Vui lòng nhập username và password</string>
     <string name="login_error_wrong">Sai username hoặc password</string>
@@ -90,6 +90,7 @@
     <string name="about_map_attribution">© OpenStreetMap contributors</string>
 
     <!-- Menu -->
+    <string name="menu_categories">Quản lý danh mục</string>
     <string name="menu_all_foods">Tất cả món ăn</string>
     <string name="menu_about">Giới thiệu</string>
     <string name="menu_exit">Thoát</string>

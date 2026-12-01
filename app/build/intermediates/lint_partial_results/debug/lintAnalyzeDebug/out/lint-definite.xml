@@ -4,12 +4,12 @@
     <incident
         id="AndroidGradlePluginVersion"
         severity="warning"
-        message="A newer version of com.android.application than 9.4.1 is available: 9.5.2">
+        message="A newer version of com.android.application than 9.4.1 is available: 9.5.3">
         <fix-replace
-            description="Replace with 9.5.2"
+            description="Replace with 9.5.3"
             family="Update versions"
             oldString="9.4.1"
-            replacement="9.5.2"
+            replacement="9.5.3"
             priority="0"/>
         <location
             file="../gradle/libs.versions.toml"
@@ -25,7 +25,7 @@
                 string="com.android.application"/>
             <entry
                 name="revision"
-                string="9.5.2"/>
+                string="9.5.3"/>
         </map>
     </incident>
 
@@ -37,10 +37,10 @@
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values-en/strings.xml"
             line="35"
             column="5"
-            startOffset="1897"
+            startOffset="1917"
             endLine="35"
             endColumn="124"
-            endOffset="2016"/>
+            endOffset="2036"/>
     </incident>
 
     <incident
@@ -361,6 +361,20 @@
             endLine="124"
             endColumn="35"
             endOffset="4480"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;admin&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="84"
+            column="25"
+            startOffset="3725"
+            endLine="84"
+            endColumn="45"
+            endOffset="3745"/>
     </incident>
 
 </incidents>

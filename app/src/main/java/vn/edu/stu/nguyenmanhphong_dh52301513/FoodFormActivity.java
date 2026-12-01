@@ -295,13 +295,29 @@ public class FoodFormActivity extends AppCompatActivity {
 
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
-        if (item.getItemId() == R.id.mnuAbout) {
+        if (item.getItemId() == R.id.mnuCategories) {
+            openCategoryManagement();
+        } else if (item.getItemId() == R.id.mnuAllFoods) {
+            openFoodList();
+        } else if (item.getItemId() == R.id.mnuAbout) {
             Intent intent = new Intent(FoodFormActivity.this, AboutActivity.class);
             startActivity(intent);
         } else if (item.getItemId() == R.id.mnuExit) {
             finishAffinity();
         }
         return super.onOptionsItemSelected(item);
+    }
+
+    private void openCategoryManagement() {
+        Intent intent = new Intent(FoodFormActivity.this, CategoryActivity.class);
+        intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+        startActivity(intent);
+    }
+
+    private void openFoodList() {
+        Intent intent = new Intent(FoodFormActivity.this, FoodListActivity.class);
+        intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+        startActivity(intent);
     }
 
     @Override

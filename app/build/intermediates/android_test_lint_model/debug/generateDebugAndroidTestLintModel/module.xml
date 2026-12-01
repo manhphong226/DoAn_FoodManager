@@ -1,6 +1,6 @@
 <lint-module
     format="1"
-    dir="D:\Projects code\Android_Studio\DoAnGK_fake\app\app"
+    dir="D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app"
     name=":app"
     type="APP"
     maven="NguyenManhPhong_DH52301513:app:unspecified"

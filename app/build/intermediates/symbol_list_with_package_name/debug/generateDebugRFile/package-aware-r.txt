@@ -34,6 +34,7 @@ id main
 id mapView
 id mnuAbout
 id mnuAllFoods
+id mnuCategories
 id mnuExit
 id recyclerView
 id spCategory
@@ -138,6 +139,7 @@ string login_username_hint
 string login_username_label
 string menu_about
 string menu_all_foods
+string menu_categories
 string menu_exit
 style Base_Theme_QuanLyMonAn
 style TextAppearance_QuanLyMonAn_ToolbarTitle

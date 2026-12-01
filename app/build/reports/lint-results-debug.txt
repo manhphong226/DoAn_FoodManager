@@ -1,4 +1,4 @@
-D:\Projects code\Android_Studio\DoAnGK_fake\app\gradle\libs.versions.toml:2: Warning: A newer version of com.android.application than 9.4.1 is available: 9.5.2 [AndroidGradlePluginVersion]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\gradle\libs.versions.toml:2: Warning: A newer version of com.android.application than 9.4.1 is available: 9.5.3 [AndroidGradlePluginVersion]
 agp = "9.4.1"
       ~~~~~~~
 
@@ -9,7 +9,7 @@ agp = "9.4.1"
    with an older version. However, you may simply not be aware that a more
    recent version is available, and that is what this lint check helps find.
 
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\values-en\strings.xml:35: Warning: Formatting %d followed by words ("food"): This should probably be a plural rather than a string [PluralsCandidate]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\values-en\strings.xml:35: Warning: Formatting %d followed by words ("food"): This should probably be a plural rather than a string [PluralsCandidate]
     <string name="category_delete_blocked_message">Category %1$s is used by %2$d food(s), so it cannot be deleted.</string>
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -34,7 +34,7 @@ D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\values-en\strin
 
    https://developer.android.com/guide/topics/resources/string-resource.html#Plurals
 
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\AndroidManifest.xml:14: Warning: The attribute android:allowBackup is deprecated from Android 12 and the default allows backup [DataExtractionRules]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\AndroidManifest.xml:14: Warning: The attribute android:allowBackup is deprecated from Android 12 and the default allows backup [DataExtractionRules]
         android:allowBackup="true"
                              ~~~~
 
@@ -54,10 +54,10 @@ D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\AndroidManifest.xml
    https://developer.android.com/about/versions/12/backup-restore#xml-changes
    https://goo.gle/DataExtractionRules
 
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\CategoryActivity.java:227: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\CategoryActivity.java:227: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
         adapter.notifyDataSetChanged();
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\FoodListActivity.java:161: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\FoodListActivity.java:161: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
         adapter.notifyDataSetChanged();
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -67,9 +67,12 @@ D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\java\vn\edu\stu\ngu
    all existing items and structure may no longer be valid. `LayoutManager`s
    will be forced to fully rebind and relayout all visible views.
 
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\values\colors.xml:9: Warning: The resource R.color.black appears to be unused [UnusedResources]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\values\colors.xml:9: Warning: The resource R.color.black appears to be unused [UnusedResources]
     <color name="black">#000000</color>
            ~~~~~~~~~~~~
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\values\strings.xml:7: Warning: The resource R.string.login_username_hint appears to be unused [UnusedResources]
+    <string name="login_username_hint">Enter username</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    Explanation for issues of type "UnusedResources":
    Unused resources make applications larger and slow down builds.
@@ -103,22 +106,22 @@ D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\values\colors.x
    </lint>
    ```
 
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_about.xml:114: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_about.xml:114: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
                 <Button
                  ~~~~~~
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_about.xml:123: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_about.xml:123: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
                 <Button
                  ~~~~~~
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_category.xml:126: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_category.xml:126: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
                 <Button
                  ~~~~~~
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_category.xml:135: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_category.xml:135: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
                 <Button
                  ~~~~~~
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_food_form.xml:165: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_food_form.xml:165: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
                 <Button
                  ~~~~~~
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity_food_form.xml:174: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_food_form.xml:174: Warning: Buttons in button bars should be borderless; use style="?android:attr/buttonBarButtonStyle" (and ?android:attr/buttonBarStyle on the parent) [ButtonStyle]
                 <Button
                  ~~~~~~
 
@@ -129,10 +132,10 @@ D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\res\layout\activity
 
    https://d.android.com/r/studio-ui/designer/material/dialogs
 
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\AboutActivity.java:122: Warning: Custom view `MapView` has setOnTouchListener called on it but does not override performClick [ClickableViewAccessibility]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\AboutActivity.java:122: Warning: Custom view `MapView` has setOnTouchListener called on it but does not override performClick [ClickableViewAccessibility]
         mapView.setOnTouchListener(new View.OnTouchListener() {
         ^
-D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\AboutActivity.java:124: Warning: onTouch should call View#performClick when a click is detected [ClickableViewAccessibility]
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\java\vn\edu\stu\nguyenmanhphong_dh52301513\AboutActivity.java:124: Warning: onTouch should call View#performClick when a click is detected [ClickableViewAccessibility]
             public boolean onTouch(View view, MotionEvent motionEvent) {
                            ~~~~~~~
 
@@ -143,4 +146,22 @@ D:\Projects code\Android_Studio\DoAnGK_fake\app\app\src\main\java\vn\edu\stu\ngu
    actions should ideally be placed in View#performClick as some accessibility
    services invoke performClick when a click action should occur.
 
-0 errors, 14 warnings
+D:\Projects code\Android_Studio\DoAnGK_foodManager\app\app\src\main\res\layout\activity_login.xml:84: Warning: Hardcoded string "admin", should use @string resource [HardcodedText]
+                        android:hint="admin"
+                        ~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+0 errors, 16 warnings
